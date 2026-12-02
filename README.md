@@ -1,5 +1,11 @@
 # SEASONLEDGER — The Ledger Gardens of Tumbuh Vale
 
+![make.fun bounty](https://make.fun/badge/best-gardening-game-20261201-2200.svg)
+![rank](https://make.fun/badge/best-gardening-game-20261201-2200/zulfakarali013/seasonledger-gardening-game/rank.svg)
+![reward](https://make.fun/badge/best-gardening-game-20261201-2200/zulfakarali013/seasonledger-gardening-game/reward.svg)
+
+An entry for the make.fun bounty [Best Gardening Game](https://make.fun/bounty/best-gardening-game-20261201-2200).
+
 **12 crops · 4 growth stages · 24 beds · 28-day years · 4 tools in hand · 5 valley folk writing orders · a Ledger that grades every bed**
 
 Keep a garden the way a ledger is kept. You are the Keeper of the Ledger Gardens of
